@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trappin Cutz Barbershop — Fades, Waves & Kids Cuts | S Westmoreland Rd, Dallas</title>
+<meta name="description" content="Trappin Cutz Barbershop on S Westmoreland Rd, Dallas. 4.9-star fades, waves, beard trims, and kids cuts. Call (214) 694-3634.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0f08;
+  --surface:#131a0f;
+  --text:#eeeade;
+  --dim:rgba(238,234,222,.55);
+  --green:#3aac6e;
+  --green-dark:#1d5c3a;
+  --gold:#c99a2e;
+  --rule:rgba(238,234,222,.1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif;
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+.display{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.015em}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Header */
+header{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:18px 0;border-bottom:1px solid var(--rule);
+}
+.wordmark{font-size:1.25rem;color:var(--text);text-decoration:none;line-height:1}
+.wordmark span{color:var(--green)}
+.head-right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1.5px solid var(--rule);overflow:hidden}
+.lang button{
+  background:none;border:0;color:var(--dim);cursor:pointer;
+  font:700 .78rem 'DM Sans',sans-serif;letter-spacing:.08em;padding:7px 12px;
+}
+.lang button.active{background:var(--text);color:var(--bg)}
+
+.btn{
+  display:inline-block;text-decoration:none;text-align:center;
+  font-weight:700;letter-spacing:.03em;padding:14px 26px;border:2px solid transparent;
+  transition:transform .12s ease,background .12s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn-solid{background:var(--green);color:var(--bg);border-color:var(--green)}
+.btn-solid:hover{background:#45c27e}
+.btn-outline{border-color:var(--rule);color:var(--text)}
+.btn-outline:hover{border-color:var(--green)}
+.btn-gold{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.btn-gold:hover{background:#daa832}
+.btn-small{padding:10px 16px;font-size:.88rem}
+
+/* Hero — two columns desktop, stacked mobile */
+.hero{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:32px;align-items:center;padding:56px 0 68px;
+}
+@media(max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+
+.badge{
+  display:inline-flex;gap:10px;align-items:center;
+  border:1.5px solid var(--rule);padding:8px 14px;
+  font-size:.85rem;font-weight:700;margin-bottom:22px;
+}
+.badge .s{color:var(--green);letter-spacing:.08em}
+h1{font-size:clamp(2.8rem,8vw,5rem);line-height:.95;margin-bottom:22px}
+h1 .alt{color:var(--green)}
+h1 .outlined{
+  -webkit-text-fill-color:transparent;color:transparent;
+  -webkit-text-stroke:2px var(--gold);
+}
+.hero-text p{max-width:46ch;color:var(--dim);font-size:1.05rem;margin-bottom:32px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Chairs SVG */
+.chairs-wrap{position:relative}
+.chairs-svg{width:100%;height:auto;display:block;max-height:290px}
+
+/* Sections */
+section{padding:62px 0;border-top:1px solid var(--rule)}
+.eyebrow{
+  display:inline-block;background:var(--green-dark);color:var(--green);
+  font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  padding:5px 11px;margin-bottom:16px;border-radius:2px;
+}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);margin-bottom:32px;line-height:1.06}
+
+/* Services index list */
+.svc-list{border-top:1px solid var(--rule)}
+.svc{
+  display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:baseline;
+  padding:22px 0;border-bottom:1px solid var(--rule);
+}
+.svc h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:1.25rem}
+.svc p{grid-column:1/-1;color:var(--dim);font-size:.97rem;max-width:58ch}
+.svc .who{font-weight:700;color:var(--gold);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.svc-note{margin-top:18px;color:var(--dim);font-size:.94rem}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.review{background:var(--surface);border-left:3px solid var(--green);padding:22px 20px}
+.review:nth-child(2){border-left-color:var(--gold)}
+.review:nth-child(3){border-left-color:rgba(238,234,222,.18)}
+.review p{font-size:1.03rem;font-weight:500;margin-bottom:12px}
+.review footer{font-size:.79rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.g-note{margin-top:16px;font-size:.82rem;color:var(--dim)}
+
+/* Visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+@media(max-width:680px){.visit{grid-template-columns:1fr}}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:10px 2px;border-bottom:1px solid var(--rule);font-size:.97rem;font-weight:500}
+.hours td:last-child{text-align:right;color:var(--dim)}
+.hours tr.today td{font-weight:700}
+.hours tr.today td:last-child{color:var(--green)}
+address{font-style:normal;color:var(--dim);margin:14px 0 24px;line-height:1.9;font-weight:500}
+.visit-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Closing band */
+.band{background:var(--surface);text-align:center;padding:74px 22px;border-top:1px solid var(--rule)}
+.band h2{margin-bottom:12px}
+.band h2 .g{color:var(--gold)}
+.band p{color:var(--dim);margin-bottom:30px;max-width:48ch;margin-left:auto;margin-right:auto}
+
+footer.site{
+  padding:28px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:.8rem;color:var(--dim);border-top:1px solid var(--rule);
+}
+footer.site a{color:var(--dim)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <a class="wordmark display" href="#">Trappin <span>Cutz</span></a>
+    <div class="head-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-es" onclick="setLang('es')">ES</button>
+      </div>
+      <a class="btn btn-solid btn-small" href="tel:+12146943634" data-en="Call now" data-es="Llamar">Call now</a>
+    </div>
+  </header>
+
+  <section class="hero" style="border-top:0">
+    <!-- Left: text -->
+    <div class="hero-text">
+      <div class="badge">
+        <span class="s" aria-hidden="true">★★★★★</span>
+        <span data-en="4.9 on Google · 76 reviews" data-es="4.9 en Google · 76 reseñas">4.9 on Google · 76 reviews</span>
+      </div>
+      <h1 class="display">
+        <span data-en="Fades." data-es="Fades.">Fades.</span><br>
+        <span class="alt" data-en="Waves." data-es="Waves.">Waves.</span><br>
+        <span class="outlined" data-en="Family." data-es="Familia.">Family.</span>
+      </h1>
+      <p data-en="Southwest Dallas' barbershop on Westmoreland — where regulars have kept the same chair for over a decade."
+         data-es="La barbería del suroeste de Dallas en Westmoreland — donde los clientes llevan más de una década en la misma silla.">
+         Southwest Dallas' barbershop on Westmoreland — where regulars have kept the same chair for over a decade.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid" href="tel:+12146943634" data-en="Call (214) 694-3634" data-es="Llamar (214) 694-3634">Call (214) 694-3634</a>
+        <a class="btn btn-outline" href="sms:+12146943634" data-en="Text the shop" data-es="Enviar mensaje">Text the shop</a>
+      </div>
+    </div>
+
+    <!-- Right: barbershop illustration — three empty chairs, avatars coming -->
+    <div class="hero-visual">
+      <div class="chairs-wrap">
+        <svg class="chairs-svg" viewBox="0 0 420 278" xmlns="http://www.w3.org/2000/svg" aria-label="Three barber chairs">
+
+          
+          <!-- ═══ CHAIR 1 · cx=70 ═══ -->
+          <ellipse cx="70" cy="254" rx="50" ry="5" fill="rgba(0,0,0,.5)"/>
+          <ellipse cx="70" cy="249" rx="44" ry="6" fill="#2a2508"/>
+          <ellipse cx="70" cy="245" rx="40" ry="3.5" fill="#5a4f14"/>
+          <rect x="63" y="200" width="14" height="45" rx="2" fill="#2a2508"/>
+          <rect x="66" y="200" width="5" height="45" rx="1" fill="#3a320e" opacity=".7"/>
+          <rect x="34" y="212" width="72" height="9" rx="3" fill="#2a2508"/>
+          <rect x="28" y="188" width="84" height="24" rx="5" fill="#1c3422"/>
+          <rect x="30" y="188" width="80" height="12" rx="4" fill="#274e32"/>
+          <rect x="28" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="100" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="32" y="64" width="76" height="128" rx="6" fill="#1c3422"/>
+          <rect x="36" y="66" width="68" height="72" rx="5" fill="#274e32"/>
+          <rect x="46" y="50" width="48" height="22" rx="5" fill="#1c3422"/>
+          <rect x="48" y="50" width="44" height="12" rx="4" fill="#274e32"/>
+
+          <!-- ═══ CHAIR 2 · cx=210 ═══ -->
+          <ellipse cx="210" cy="254" rx="50" ry="5" fill="rgba(0,0,0,.5)"/>
+          <ellipse cx="210" cy="249" rx="44" ry="6" fill="#2a2508"/>
+          <ellipse cx="210" cy="245" rx="40" ry="3.5" fill="#5a4f14"/>
+          <rect x="203" y="200" width="14" height="45" rx="2" fill="#2a2508"/>
+          <rect x="206" y="200" width="5" height="45" rx="1" fill="#3a320e" opacity=".7"/>
+          <rect x="174" y="212" width="72" height="9" rx="3" fill="#2a2508"/>
+          <rect x="168" y="188" width="84" height="24" rx="5" fill="#1c3422"/>
+          <rect x="170" y="188" width="80" height="12" rx="4" fill="#274e32"/>
+          <rect x="168" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="240" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="172" y="64" width="76" height="128" rx="6" fill="#1c3422"/>
+          <rect x="176" y="66" width="68" height="72" rx="5" fill="#274e32"/>
+          <rect x="186" y="50" width="48" height="22" rx="5" fill="#1c3422"/>
+          <rect x="188" y="50" width="44" height="12" rx="4" fill="#274e32"/>
+
+          <!-- ═══ CHAIR 3 · cx=350 ═══ -->
+          <ellipse cx="350" cy="254" rx="50" ry="5" fill="rgba(0,0,0,.5)"/>
+          <ellipse cx="350" cy="249" rx="44" ry="6" fill="#2a2508"/>
+          <ellipse cx="350" cy="245" rx="40" ry="3.5" fill="#5a4f14"/>
+          <rect x="343" y="200" width="14" height="45" rx="2" fill="#2a2508"/>
+          <rect x="346" y="200" width="5" height="45" rx="1" fill="#3a320e" opacity=".7"/>
+          <rect x="314" y="212" width="72" height="9" rx="3" fill="#2a2508"/>
+          <rect x="308" y="188" width="84" height="24" rx="5" fill="#1c3422"/>
+          <rect x="310" y="188" width="80" height="12" rx="4" fill="#274e32"/>
+          <rect x="308" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="380" y="140" width="12" height="52" rx="3" fill="#1c3422"/>
+          <rect x="312" y="64" width="76" height="128" rx="6" fill="#1c3422"/>
+          <rect x="316" y="66" width="68" height="72" rx="5" fill="#274e32"/>
+          <rect x="326" y="50" width="48" height="22" rx="5" fill="#1c3422"/>
+          <rect x="328" y="50" width="44" height="12" rx="4" fill="#274e32"/>
+
+          <!-- Barber pole accent -->
+          <rect x="6" y="64" width="7" height="170" rx="3.5" fill="#1c3422"/>
+          <rect x="6" y="64"  width="7" height="22" rx="3" fill="#c99a2e"/>
+          <rect x="6" y="100" width="7" height="16" rx="3" fill="#c99a2e"/>
+          <rect x="6" y="134" width="7" height="15" rx="3" fill="#c99a2e"/>
+          <rect x="6" y="168" width="7" height="14" rx="3" fill="#c99a2e"/>
+          <rect x="6" y="202" width="7" height="14" rx="3" fill="#c99a2e"/>
+          <circle cx="9.5" cy="62" r="6" fill="#c99a2e"/>
+          <circle cx="9.5" cy="236" r="6" fill="#c99a2e"/>
+
+          <!-- "Your chair is ready" text -->
+          <text x="210" y="34" text-anchor="middle" font-family="Anton,sans-serif" font-size="11" letter-spacing="2" fill="rgba(58,172,110,.4)">YOUR CHAIR IS READY</text>
+
+          <!-- Floor line -->
+          <line x1="6" y1="255" x2="414" y2="255" stroke="rgba(58,172,110,.18)" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <span class="eyebrow" data-en="The lineup" data-es="El menú">The lineup</span>
+    <h2 class="display" data-en="What we cut" data-es="Lo que cortamos">What we cut</h2>
+    <div class="svc-list">
+      <div class="svc">
+        <h3 data-en="Fades &amp; Tapers" data-es="Fades y Tapers">Fades &amp; Tapers</h3>
+        <span class="who" data-en="All styles" data-es="Todos los estilos">All styles</span>
+        <p data-en="Bald fades, low, mid, high — blended smooth and cut the way you asked." data-es="Bald fades, bajo, medio, alto — difuminado suave y cortado como lo pediste.">Bald fades, low, mid, high — blended smooth and cut the way you asked.</p>
+      </div>
+      <div class="svc">
+        <h3 data-en="Waves &amp; Maintenance" data-es="Waves y Mantenimiento">Waves &amp; Maintenance</h3>
+        <span class="who" data-en="Stay spinning" data-es="Siempre marcadas">Stay spinning</span>
+        <p data-en="Cuts that keep your waves right — precision length, clean edges, every time." data-es="Cortes que mantienen tus waves perfectas — largo preciso, bordes limpios, siempre.">Cuts that keep your waves right — precision length, clean edges, every time.</p>
+      </div>
+      <div class="svc">
+        <h3 data-en="Beard &amp; Facial Care" data-es="Barba y Cuidado Facial">Beard &amp; Facial Care</h3>
+        <span class="who" data-en="Sharp lines" data-es="Líneas nítidas">Sharp lines</span>
+        <p data-en="Beard shaping and facial hair maintenance — a decade of trusted hands." data-es="Perfilado de barba y mantenimiento facial — una década de manos de confianza.">Beard shaping and facial hair maintenance — a decade of trusted hands.</p>
+      </div>
+      <div class="svc">
+        <h3 data-en="Kids Cuts" data-es="Cortes para Niños">Kids Cuts</h3>
+        <span class="who" data-en="Family friendly" data-es="Para la familia">Family friendly</span>
+        <p data-en="Fast, patient, and clean — cuts the whole family comes back for." data-es="Rápido, con paciencia y limpio — cortes por los que vuelve toda la familia.">Fast, patient, and clean — cuts the whole family comes back for.</p>
+      </div>
+    </div>
+    <p class="svc-note" data-en="Call or text for current prices — walk-ins welcome when a chair is open." data-es="Llama o escribe para precios actuales — walk-ins bienvenidos cuando hay silla libre.">Call or text for current prices — walk-ins welcome when a chair is open.</p>
+  </section>
+
+  <section id="reviews">
+    <span class="eyebrow" data-en="Real ones know" data-es="Los de verdad saben">Real ones know</span>
+    <h2 class="display" data-en="4.9 stars on Westmoreland" data-es="4.9 estrellas en Westmoreland">4.9 stars on Westmoreland</h2>
+    <div class="reviews">
+      <article class="review">
+        <p data-en="&ldquo;Got my waves right.&rdquo;" data-es="&ldquo;Me dejó las waves perfectas.&rdquo;">&ldquo;Got my waves right.&rdquo;</p>
+        <footer data-en="Google review" data-es="Reseña de Google">Google review</footer>
+      </article>
+      <article class="review">
+        <p data-en="&ldquo;Clean, smooth, and fast — worth every dollar.&rdquo;" data-es="&ldquo;Limpio, suave y rápido — vale cada dólar.&rdquo;">&ldquo;Clean, smooth, and fast — worth every dollar.&rdquo;</p>
+        <footer data-en="Google review" data-es="Reseña de Google">Google review</footer>
+      </article>
+      <article class="review">
+        <p data-en="&ldquo;My husband has been going to Eric for over a decade.&rdquo;" data-es="&ldquo;Mi esposo lleva más de una década con Eric.&rdquo;">&ldquo;My husband has been going to Eric for over a decade.&rdquo;</p>
+        <footer data-en="Google review" data-es="Reseña de Google">Google review</footer>
+      </article>
+    </div>
+    <p class="g-note" data-en="Excerpts from public Google reviews of Trappin Cutz Barbershop." data-es="Extractos de reseñas públicas de Google sobre Trappin Cutz Barbershop.">Excerpts from public Google reviews of Trappin Cutz Barbershop.</p>
+  </section>
+
+  <section id="visit">
+    <span class="eyebrow" data-en="Slide through" data-es="Pásate">Slide through</span>
+    <h2 class="display" data-en="Hours &amp; location" data-es="Horario y ubicación">Hours &amp; location</h2>
+    <div class="visit">
+      <div>
+        <table class="hours">
+          <tr><td data-en="Monday"    data-es="Lunes">Monday</td>    <td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Tuesday"   data-es="Martes">Tuesday</td>   <td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Wednesday" data-es="Miércoles">Wednesday</td><td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Thursday"  data-es="Jueves">Thursday</td>  <td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Friday"    data-es="Viernes">Friday</td>   <td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Saturday"  data-es="Sábado">Saturday</td>  <td>10:00 – 7:00</td></tr>
+          <tr><td data-en="Sunday"    data-es="Domingo">Sunday</td>   <td data-en="Closed" data-es="Cerrado">Closed</td></tr>
+        </table>
+      </div>
+      <div>
+        <address>
+          Trappin Cutz Barbershop<br>
+          4234 S Westmoreland Rd<br>
+          Dallas, TX 75233
+        </address>
+        <div class="visit-btns">
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Trappin+Cutz+Barbershop+4234+S+Westmoreland+Dallas+TX"
+             data-en="Get directions" data-es="Cómo llegar">Get directions</a>
+          <a class="btn btn-outline" href="tel:+12146943634"
+             data-en="Call the shop" data-es="Llamar al local">Call the shop</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="band">
+  <h2 class="display"><span data-en="Stay" data-es="Mantente">Stay</span> <span class="g" data-en="fresh." data-es="fresh.">fresh.</span></h2>
+  <p data-en="Call or text to lock in your spot — or slide through and take the next open chair."
+     data-es="Llama o escribe para apartar tu lugar — o pásate y toma la próxima silla libre.">
+     Call or text to lock in your spot — or slide through and take the next open chair.</p>
+  <a class="btn btn-gold" href="tel:+12146943634"
+     data-en="Call (214) 694-3634" data-es="Llamar (214) 694-3634">Call (214) 694-3634</a>
+</div>
+
+<div class="wrap">
+  <footer class="site">
+    <span>© 2026 Trappin Cutz Barbershop · Dallas, TX</span>
+    <span data-en="Demo site concept by <a href='https://verveandverse.com'>Verve &amp; Verse Studio</a>"
+          data-es="Concepto de sitio demo por <a href='https://verveandverse.com'>Verve &amp; Verse Studio</a>">
+          Demo site concept by <a href="https://verveandverse.com">Verve &amp; Verse Studio</a></span>
+  </footer>
+</div>
+
+<script>
+function setLang(lang){
+  document.documentElement.lang=lang;
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+  document.getElementById('btn-es').classList.toggle('active',lang==='es');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    el.innerHTML=el.getAttribute('data-'+lang);
+  });
+}
+(function(){
+  var d=new Date().getDay();
+  var rows=document.querySelectorAll('.hours tr');
+  var idx=(d===0)?6:d-1;
+  if(rows[idx]) rows[idx].classList.add('today');
+})();
+</script>
+</body>
+</html>
